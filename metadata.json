@@ -1,0 +1,6 @@
+{
+  "name": "MagickTech Kitchen Design Automation",
+  "description": "A premium workspace for interior designers and architects to automate kitchen designs, extract bills of materials, and generate high-end PPTX and PDF client reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
